@@ -1,4 +1,5 @@
-<img width="902" height="714" alt="image" src="https://github.com/user-attachments/assets/6206f4c5-d3b2-4b8f-9f2a-a1e1d3e8eb98" />
+<img width="1150" height="873" alt="image" src="https://github.com/user-attachments/assets/113e29cf-5a5d-4ae5-875c-e98da1a20fd9" />
+
 
 # Tailcat 项目介绍
 
